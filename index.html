@@ -1,0 +1,741 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Proscoop — Es Krim Tinggi Protein dari Tempe &amp; Susu Kedelai</title>
+  <meta name="description" content="Proscoop menghadirkan es krim tinggi protein berbahan lokal tempe dan susu kedelai (bebas laktosa) dengan harga anak kampus Rp15.000 per cup 100 ml. Pre-order langsung via WhatsApp area Jakarta." />
+  <meta name="keywords" content="es krim tinggi protein, es krim tempe, es krim susu kedelai bebas laktosa, camilan fitness murah Jakarta, Proscoop UPNVJ, protein plant based lokal" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://proscoop.id/" />
+
+  <!-- Open Graph / Social Sharing (SEO Poin 9) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="id_ID" />
+  <meta property="og:title" content="Proscoop — Es Krim Tinggi Protein Harga Anak Kampus" />
+  <meta property="og:description" content="Protein rasa es krim dari tempe & susu kedelai. Varian Choco-Banana & Matcha bebas laktosa, Rp15.000 per cup 100 ml." />
+  <meta property="og:image" content="assets/hero-cup.png" />
+
+  <!-- Structured Data (JSON-LD) for Local SEO -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FoodEstablishment",
+    "name": "Proscoop",
+    "description": "Es krim tinggi protein berbahan dasar tempe dan susu kedelai (bebas laktosa) produksi mahasiswa S1 Sistem Informasi UPN Veteran Jakarta.",
+    "servesCuisine": "Healthy Dessert, High-Protein Ice Cream",
+    "areaServed": "Jakarta dan sekitarnya",
+    "priceRange": "Rp15.000 - Rp18.000",
+    "hasMenu": {
+      "@type": "Menu",
+      "hasMenuSection": {
+        "@type": "MenuSection",
+        "name": "Varian MVP 100 ml",
+        "hasMenuItem": [
+          {
+            "@type": "MenuItem",
+            "name": "Proscoop Tempe Choco-Banana (100 ml)",
+            "description": "Tempe kukus halus dipadukan pisang matang dan bubuk kakao murni untuk menyamarkan aroma tempe.",
+            "offers": { "@type": "Offer", "price": "15000", "priceCurrency": "IDR" }
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Proscoop Susu Kedelai Matcha (100 ml)",
+            "description": "Berbasis susu kedelai, bebas laktosa tanpa susu sapi. Ramah perut sensitif dan plant-based.",
+            "offers": { "@type": "Offer", "price": "15000", "priceCurrency": "IDR" }
+          }
+        ]
+      }
+    }
+  }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#menu">Langsung ke menu varian</a>
+
+  <!-- Header -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Beranda Proscoop">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 36 36" width="32" height="32" fill="none">
+            <circle cx="18" cy="14" r="9.5" fill="#FDC641"/>
+            <path d="M10.5 14c0-4.1 3.4-7.5 7.5-7.5 1.7 0 3.3.6 4.6 1.6" stroke="#FFF4CE" stroke-width="2" stroke-linecap="round"/>
+            <path d="M7.5 17.5h21l-2.6 11.2a3.5 3.5 0 0 1-3.4 2.8h-9a3.5 3.5 0 0 1-3.4-2.8L7.5 17.5Z" fill="#FAF6EE" stroke="#3F2312" stroke-width="1.8" stroke-linejoin="round"/>
+            <rect x="6" y="15.5" width="24" height="3.2" rx="1.6" fill="#FAF6EE" stroke="#3F2312" stroke-width="1.6"/>
+          </svg>
+        </span>
+        <span class="brand-name">Proscoop</span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Navigasi utama">
+        <a href="#menu">Varian</a>
+        <a href="#bandingkan">Bandingkan</a>
+        <a href="#cara-pesan">Cara Pesan</a>
+        <a href="#hub-qr">Uji Rasa &amp; QR</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="btn-label-preview" id="openLabelBtn" aria-label="Lihat stiker label kemasan">
+          <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><path d="M14 14h3v3h-3zM20 14v7M14 20h3"/></svg>
+          <span>Label Cup</span>
+        </button>
+        <button type="button" class="cart-trigger" id="openCartBtn" aria-label="Buka keranjang pre-order">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+          <span class="cart-label">Keranjang</span>
+          <span class="cart-badge" id="headerCartCount" hidden>0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="hero-tag">Batch PO Perdana • Jakarta &amp; sekitar</p>
+          <h1>Protein enak rasa es krim, harga anak kampus.</h1>
+          <p class="hero-desc">
+            Dibuat dari tempe kukus dan susu kedelai lokal dalam cup 100 ml. Praktis setelah gym, aman untuk perut sensitif laktosa, tanpa terasa seperti makanan diet.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#menu" class="btn btn-gold">Pilih Varian &amp; Pre-Order</a>
+            <a href="#hub-qr" class="btn btn-outline-light" data-switch-tab="feedback">Isi Uji Rasa (QR)</a>
+          </div>
+
+          <dl class="hero-facts">
+            <div>
+              <dt>Harga perkenalan</dt>
+              <dd>Rp15.000 <small>/ cup 100 ml</small></dd>
+            </div>
+            <div>
+              <dt>Estimasi protein</dt>
+              <dd>~10–12 g <small>uji lab menyusul*</small></dd>
+            </div>
+            <div>
+              <dt>Kuota uji PO</dt>
+              <dd id="heroQuotaText">50 cup <small>per batch</small></dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-ring">
+            <img src="assets/hero-cup.png" alt="Cup es krim Proscoop tinggi protein berbahan tempe dan susu kedelai bersama potongan tempe dan botol susu kedelai" width="520" height="520" loading="eager" />
+          </div>
+          <p class="asset-caption">Visual ilustrasi awal dari Pitch Deck Proscoop</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Menu Varian -->
+    <section class="section" id="menu">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2>Pilih varian Proscoop</h2>
+            <p class="section-sub">Dua varian utama siap dipesan untuk validasi batch perdana. Pesanan langsung diteruskan ke WhatsApp tanpa komisi platform.</p>
+          </div>
+          <div class="filter-bar" role="group" aria-label="Filter varian">
+            <button type="button" class="filter-chip is-active" data-filter="all">Semua</button>
+            <button type="button" class="filter-chip" data-filter="single">Satuan 100 ml</button>
+            <button type="button" class="filter-chip" data-filter="bundle">Paket &amp; Langganan</button>
+            <button type="button" class="filter-chip" data-filter="lactose-free">Bebas Laktosa</button>
+          </div>
+        </div>
+
+        <!-- Primary 2 Signature Flavor Cards (distinct brand color surfaces!) -->
+        <div class="flavor-grid">
+          <!-- Varian 1: Tempe Choco-Banana -->
+          <article class="flavor-card flavor-choco" data-category="single lactose-free">
+            <div class="flavor-media">
+              <img src="assets/varian-choco-banana.png" alt="Cup Proscoop varian Tempe Choco-Banana 100 ml" width="416" height="598" loading="lazy" />
+              <span class="flavor-pill">Varian 1 • Fokus MVP</span>
+            </div>
+            <div class="flavor-body">
+              <div class="flavor-meta-row">
+                <span>100 ml</span>
+                <span>Est. ~10–12 g protein*</span>
+              </div>
+              <h3>Tempe Choco-Banana</h3>
+              <p>Tempe kukus yang dihaluskan, dipadukan pisang matang dan bubuk kakao murni untuk menyamarkan aroma langu tempe. Tekstur lembut dengan manis alami.</p>
+              <p class="flavor-fit">Cocok untuk kamu yang cari protein harian ekonomis habis latihan.</p>
+
+              <div class="flavor-footer">
+                <div class="price-block">
+                  <span class="price">Rp15.000</span>
+                  <span class="unit">per cup</span>
+                </div>
+                <div class="card-controls">
+                  <button type="button" class="btn-detail" data-product-detail="choco-banana">Detail &amp; Bahan</button>
+                  <div class="qty-slot" data-product-id="choco-banana"></div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Varian 2: Susu Kedelai Matcha -->
+          <article class="flavor-card flavor-matcha" data-category="single lactose-free">
+            <div class="flavor-media">
+              <img src="assets/varian-matcha.png" alt="Cup Proscoop varian Susu Kedelai Matcha 100 ml bebas laktosa" width="426" height="598" loading="lazy" />
+              <span class="flavor-pill">Varian 2 • Bebas Laktosa</span>
+            </div>
+            <div class="flavor-body">
+              <div class="flavor-meta-row">
+                <span>100 ml</span>
+                <span>Plant-based • Tanpa susu sapi</span>
+              </div>
+              <h3>Susu Kedelai Matcha</h3>
+              <p>Berbasis susu kedelai lokal dengan aroma teh hijau matcha yang ringan dan seimbang. Sepenuhnya bebas laktosa sehingga nyaman di perut sensitif.</p>
+              <p class="flavor-fit">Cocok untuk pengidap intoleransi laktosa &amp; pelaku pola makan nabati.</p>
+
+              <div class="flavor-footer">
+                <div class="price-block">
+                  <span class="price">Rp15.000</span>
+                  <span class="unit">per cup</span>
+                </div>
+                <div class="card-controls">
+                  <button type="button" class="btn-detail" data-product-detail="kedelai-matcha">Detail &amp; Bahan</button>
+                  <div class="qty-slot" data-product-id="kedelai-matcha"></div>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Secondary Row: Bundling, Langganan & Coming Soon Fase 2 -->
+        <div class="secondary-grid">
+          <article class="pack-card" data-category="bundle lactose-free">
+            <div class="pack-top">
+              <span class="pack-tag">Hemat Rp3.000</span>
+              <span class="pack-size">3 × 100 ml</span>
+            </div>
+            <h3>Paket Bundling Coba (3 Cup)</h3>
+            <p>Bebas campur varian Tempe Choco-Banana &amp; Susu Kedelai Matcha (tulis komposisi rasa di catatan pesanan).</p>
+            <div class="pack-bottom">
+              <div>
+                <span class="price-dark">Rp42.000</span>
+                <s class="price-old">Rp45.000</s>
+              </div>
+              <div class="qty-slot" data-product-id="bundle-3"></div>
+            </div>
+          </article>
+
+          <article class="pack-card" data-category="bundle lactose-free">
+            <div class="pack-top">
+              <span class="pack-tag">Favorit Anak Gym</span>
+              <span class="pack-size">5 × 100 ml / minggu</span>
+            </div>
+            <h3>Langganan Mingguan (5 Cup)</h3>
+            <p>Stok protein praktis untuk jadwal latihan 4–5 kali seminggu. Langsung dapat 1 ekstra stempel di kartu loyalitas.</p>
+            <div class="pack-bottom">
+              <div>
+                <span class="price-dark">Rp69.000</span>
+                <s class="price-old">Rp75.000</s>
+              </div>
+              <div class="qty-slot" data-product-id="sub-5"></div>
+            </div>
+          </article>
+
+          <article class="pack-card pack-upcoming" data-category="single">
+            <div class="pack-top">
+              <span class="pack-tag tag-muted">Segera • Fase 2</span>
+              <span class="pack-size">Dalam riset lab</span>
+            </div>
+            <h3>Dada Ayam Salted Caramel</h3>
+            <p>Dada ayam matang halus berpadu rasa manis-gurih ringan. Ditunda ke Fase 2 sampai lolos uji keamanan pangan &amp; mikrobiologi ketat.</p>
+            <div class="pack-bottom">
+              <span class="waitlist-count" id="waitlistCountText">Belum dibuka PO</span>
+              <button type="button" class="btn-waitlist" id="joinWaitlistBtn">Tandai Minat</button>
+            </div>
+          </article>
+        </div>
+
+        <p class="footnote">*Kadar protein per cup (~10–12 g) merupakan estimasi awal berbasis komposisi bahan. Angka resmi Nutrition Facts akan diterbitkan setelah uji laboratorium pangan.</p>
+      </div>
+    </section>
+
+    <!-- Bandingkan Kompetitor -->
+    <section class="section section-tinted" id="bandingkan">
+      <div class="container">
+        <div class="compare-layout">
+          <div class="compare-intro">
+            <h2>Kenapa Proscoop berbeda?</h2>
+            <p>Sebagian besar sumber protein atau es krim di pasaran hanya menang di dua dari tiga hal: kadar protein, harga, atau rasa. Proscoop meracik ketiganya memakai pangan lokal.</p>
+
+            <div class="persona-switch" role="tablist" aria-label="Pilih profil kebutuhan">
+              <button type="button" class="persona-btn is-active" role="tab" aria-selected="true" data-persona="rizky">Rizky, 21 — Rutin Gym</button>
+              <button type="button" class="persona-btn" role="tab" aria-selected="false" data-persona="dinda">Dinda, 24 — Intoleran Laktosa</button>
+            </div>
+
+            <div class="persona-box" id="personaBox">
+              <p class="persona-problem"><strong>Tantangan:</strong> Ngegym 4× seminggu tapi uang saku terbatas untuk beli whey rutin, dan cepat bosan makan dada ayam rebus.</p>
+              <p class="persona-answer"><strong>Rekomendasi Proscoop:</strong> <em>Tempe Choco-Banana</em> — protein lokal terjangkau Rp15.000/cup yang enak disantap habis latihan.</p>
+            </div>
+          </div>
+
+          <div class="compare-table-wrap" tabindex="0" aria-label="Tabel perbandingan Proscoop dengan produk lain">
+            <table class="compare-table">
+              <thead>
+                <tr>
+                  <th scope="col">Aspek</th>
+                  <th scope="col">Whey &amp; Bar</th>
+                  <th scope="col">Dada Ayam</th>
+                  <th scope="col">Es Krim Biasa</th>
+                  <th scope="col">Es Krim Impor</th>
+                  <th scope="col" class="col-proscoop">Proscoop</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">Tinggi protein</th>
+                  <td>Ya</td>
+                  <td>Ya</td>
+                  <td>Rendah</td>
+                  <td>Ya</td>
+                  <td class="col-proscoop"><strong>Ya*</strong></td>
+                </tr>
+                <tr>
+                  <th scope="row">Harga terjangkau</th>
+                  <td>Tidak</td>
+                  <td>Ya</td>
+                  <td>Ya</td>
+                  <td>Mahal</td>
+                  <td class="col-proscoop"><strong>Ya (Rp15rb)</strong></td>
+                </tr>
+                <tr>
+                  <th scope="row">Bahan pangan lokal</th>
+                  <td>Tidak</td>
+                  <td>Ya</td>
+                  <td>Tidak</td>
+                  <td>Tidak</td>
+                  <td class="col-proscoop"><strong>Ya</strong></td>
+                </tr>
+                <tr>
+                  <th scope="row">Opsi bebas laktosa</th>
+                  <td>Umumnya tidak</td>
+                  <td>Ya</td>
+                  <td>Tidak</td>
+                  <td>Umumnya tidak</td>
+                  <td class="col-proscoop"><strong>Ya (kedelai)</strong></td>
+                </tr>
+                <tr>
+                  <th scope="row">Praktis siap makan</th>
+                  <td>Ya</td>
+                  <td>Perlu masak</td>
+                  <td>Ya</td>
+                  <td>Ya</td>
+                  <td class="col-proscoop"><strong>Ya</strong></td>
+                </tr>
+                <tr>
+                  <th scope="row">Terasa seperti camilan</th>
+                  <td>Kurang</td>
+                  <td>Tidak</td>
+                  <td>Ya</td>
+                  <td>Ya</td>
+                  <td class="col-proscoop"><strong>Ya</strong></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Cara Pesan & Validasi Batch -->
+    <section class="section" id="cara-pesan">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2>Dari scroll sampai es krim di tangan</h2>
+            <p class="section-sub">Diproduksi dalam skala kecil (small batch 30–50 cup per siklus) menggunakan freezer -18°C agar tekstur dan kesegaran tetap terjaga.</p>
+          </div>
+        </div>
+
+        <ol class="steps-grid">
+          <li>
+            <span class="step-num">01</span>
+            <h3>Lihat</h3>
+            <p>Kenali proses produksi higienis dari pengukusan tempe hingga reaksi uji rasa jujur di TikTok dan Instagram Reels.</p>
+          </li>
+          <li>
+            <span class="step-num">02</span>
+            <h3>Pilih varian</h3>
+            <p>Cek komposisi, estimasi protein, dan pilih Tempe Choco-Banana, Susu Kedelai Matcha, atau paket bundling di halaman ini.</p>
+          </li>
+          <li>
+            <span class="step-num">03</span>
+            <h3>Pesan via WhatsApp</h3>
+            <p>Klik kirim di keranjang. Format pesan otomatis terisi ke WhatsApp Business — langsung ke tim tanpa komisi platform.</p>
+          </li>
+          <li>
+            <span class="step-num">04</span>
+            <h3>Uji rasa &amp; balik lagi</h3>
+            <p>Scan QR Code di label cup untuk isi feedback Blind Taste Test, kumpulkan stempel loyalitas, atau lanjut langganan mingguan.</p>
+          </li>
+        </ol>
+
+        <div class="info-band">
+          <div>
+            <h3>Area distribusi tahap awal</h3>
+            <p>Pengambilan langsung (COD) di sekitar kampus <strong>UPN “Veteran” Jakarta (Pondok Labu)</strong>, titik titip jual gym mitra &amp; kafe sehat area Jakarta Selatan, serta pengiriman kurir instan dengan <em>cooler bag</em>.</p>
+          </div>
+          <a href="#menu" class="btn btn-dark">Mulai Pre-Order Batch Ini</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive QR Hub (Feedback Blind Taste, Kartu Loyalitas, Usul Rasa) -->
+    <section class="section section-gold-soft" id="hub-qr">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2>Hub Pelanggan &amp; QR Kemasan</h2>
+            <p class="section-sub">Halaman tujuan saat pembeli memindai QR Code pada stiker cup 100 ml Proscoop. Semua data tersimpan di browser untuk simulasi &amp; uji responden.</p>
+          </div>
+        </div>
+
+        <div class="hub-tabs" role="tablist" aria-label="Fitur QR pelanggan">
+          <button type="button" class="hub-tab is-active" role="tab" aria-selected="true" id="tab-feedback" aria-controls="panel-feedback" data-tab="feedback">Form Uji Rasa (Blind Taste)</button>
+          <button type="button" class="hub-tab" role="tab" aria-selected="false" id="tab-loyalty" aria-controls="panel-loyalty" data-tab="loyalty">Kartu Loyalitas Digital</button>
+          <button type="button" class="hub-tab" role="tab" aria-selected="false" id="tab-ideas" aria-controls="panel-ideas" data-tab="ideas">Usul Varian Rasa</button>
+        </div>
+
+        <!-- Panel 1: Blind Taste Feedback Form -->
+        <div class="hub-panel is-active" id="panel-feedback" role="tabpanel" aria-labelledby="tab-feedback">
+          <div class="hub-two-col">
+            <form class="card-form" id="feedbackForm" novalidate>
+              <h3>Evaluasi rasa &amp; kelayakan harga</h3>
+              <p class="form-hint">Digunakan untuk memvalidasi target MVP: skor rasa ≥ 4,0/5, aroma tempe tersamarkan ≥ 75%, dan kelayakan harga Rp15–18 ribu ≥ 70%.</p>
+
+              <div class="field-row">
+                <label class="field">
+                  <span>Nama / Inisial</span>
+                  <input type="text" name="respondent" placeholder="Contoh: Raka (Mahasiswa)" required />
+                </label>
+                <label class="field">
+                  <span>Varian yang dicoba</span>
+                  <select name="variant" required>
+                    <option value="Tempe Choco-Banana">Tempe Choco-Banana</option>
+                    <option value="Susu Kedelai Matcha">Susu Kedelai Matcha</option>
+                    <option value="Keduanya">Keduanya</option>
+                  </select>
+                </label>
+              </div>
+
+              <div class="field">
+                <span>Penilaian rasa keseluruhan (1–5)</span>
+                <div class="rating-picker" role="radiogroup" aria-label="Skor rasa 1 sampai 5">
+                  <button type="button" class="rate-btn" data-score="1">1</button>
+                  <button type="button" class="rate-btn" data-score="2">2</button>
+                  <button type="button" class="rate-btn" data-score="3">3</button>
+                  <button type="button" class="rate-btn is-selected" data-score="4">4</button>
+                  <button type="button" class="rate-btn" data-score="5">5</button>
+                </div>
+                <input type="hidden" name="score" id="scoreInput" value="4" />
+              </div>
+
+              <div class="field-row">
+                <fieldset class="field radio-group">
+                  <legend>Apakah aroma tempe tersamarkan?</legend>
+                  <label class="choice"><input type="radio" name="masked" value="Ya" checked /> Ya, tidak terasa langu</label>
+                  <label class="choice"><input type="radio" name="masked" value="Sedikit terasa" /> Sedikit terasa</label>
+                  <label class="choice"><input type="radio" name="masked" value="Masih kuat" /> Masih kuat</label>
+                </fieldset>
+
+                <fieldset class="field radio-group">
+                  <legend>Apakah Rp15.000–18.000 wajar?</legend>
+                  <label class="choice"><input type="radio" name="priceFair" value="Wajar" checked /> Wajar &amp; mau beli</label>
+                  <label class="choice"><input type="radio" name="priceFair" value="Agak mahal" /> Agak mahal</label>
+                </fieldset>
+              </div>
+
+              <label class="field">
+                <span>Masukan tekstur, manis, atau tampilan prototipe</span>
+                <textarea name="notes" rows="3" placeholder="Tulis kritik atau saran perbaikan jujur di sini..."></textarea>
+              </label>
+
+              <div class="form-actions">
+                <button type="submit" class="btn btn-dark">Simpan Feedback Uji Rasa</button>
+                <span class="form-status" id="feedbackStatus" role="status" aria-live="polite"></span>
+              </div>
+            </form>
+
+            <aside class="log-panel">
+              <div class="log-head">
+                <div>
+                  <h3>Rekap Uji Coba Sesi Ini</h3>
+                  <p class="form-hint">Memudahkan tim merekap feedback responden (bisa diekspor CSV).</p>
+                </div>
+                <button type="button" class="btn-export" id="exportCsvBtn">Ekspor CSV</button>
+              </div>
+
+              <div class="kpi-mini-grid">
+                <div class="kpi-mini">
+                  <span>Responden</span>
+                  <strong id="kpiCount">0</strong>
+                </div>
+                <div class="kpi-mini">
+                  <span>Rata-rata rasa</span>
+                  <strong id="kpiAvg">—</strong>
+                </div>
+                <div class="kpi-mini">
+                  <span>Aroma tersamar</span>
+                  <strong id="kpiMasked">—</strong>
+                </div>
+              </div>
+
+              <ul class="feedback-list" id="feedbackList">
+                <li class="empty-note">Belum ada feedback di browser ini. Coba isi form di samping saat tes ke teman atau dosen.</li>
+              </ul>
+
+              <button type="button" class="btn-clear-link" id="clearFeedbackBtn" hidden>Reset data simulasi lokal</button>
+            </aside>
+          </div>
+        </div>
+
+        <!-- Panel 2: Kartu Loyalitas Digital -->
+        <div class="hub-panel" id="panel-loyalty" role="tabpanel" aria-labelledby="tab-loyalty" hidden>
+          <div class="loyalty-card-shell">
+            <div class="loyalty-card">
+              <div class="loyalty-head">
+                <div>
+                  <h3>Kartu Loyalitas Proscoop</h3>
+                  <p>Beli 5 cup 100 ml (satuan atau bundling), dapatkan <strong>1 cup gratis</strong> pada batch berikutnya.</p>
+                </div>
+                <span class="loyalty-progress-pill" id="stampCountLabel">0 / 5 stempel</span>
+              </div>
+
+              <div class="stamps-row" id="stampsRow" aria-label="Status 5 stempel loyalitas"></div>
+
+              <div class="loyalty-actions">
+                <button type="button" class="btn btn-gold" id="addStampBtn">Simulasi +1 Stempel Pembelian</button>
+                <button type="button" class="btn btn-outline-light" id="claimRewardBtn" disabled>Klaim 1 Cup Gratis via WA</button>
+                <button type="button" class="btn-text-light" id="resetStampBtn">Reset</button>
+              </div>
+              <p class="loyalty-note">Saat produksi berjalan, stempel diverifikasi oleh admin WhatsApp Business melalui label pelanggan.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Panel 3: Usul Rasa Baru -->
+        <div class="hub-panel" id="panel-ideas" role="tabpanel" aria-labelledby="tab-ideas" hidden>
+          <div class="hub-two-col">
+            <div class="card-form">
+              <h3>Bantu tentukan varian Proscoop berikutnya</h3>
+              <p class="form-hint">Sesuai konsep pengembangan bersama komunitas, vote rasa favorit atau ajukan ide rasa barumu.</p>
+              <ul class="idea-vote-list" id="ideaVoteList"></ul>
+            </div>
+
+            <form class="card-form" id="ideaForm">
+              <h3>Punya ide rasa lain?</h3>
+              <p class="form-hint">Contoh: Tempe Kopi Susu Oat, Kedelai Black Sesame, atau Tempe Peanut Butter.</p>
+              <label class="field">
+                <span>Nama varian usulan</span>
+                <input type="text" name="ideaName" placeholder="Tulis ide rasa..." required />
+              </label>
+              <label class="field">
+                <span>Basis protein</span>
+                <select name="ideaBase">
+                  <option value="Tempe">Tempe</option>
+                  <option value="Susu Kedelai">Susu Kedelai (Bebas Laktosa)</option>
+                  <option value="Dada Ayam (Fase 2)">Dada Ayam (Fase 2)</option>
+                </select>
+              </label>
+              <button type="submit" class="btn btn-dark">Tambahkan Usulan Rasa</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="brand footer-brand">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 36 36" width="28" height="28" fill="none">
+              <circle cx="18" cy="14" r="9.5" fill="#FDC641"/>
+              <path d="M10.5 14c0-4.1 3.4-7.5 7.5-7.5 1.7 0 3.3.6 4.6 1.6" stroke="#FFF4CE" stroke-width="2" stroke-linecap="round"/>
+              <path d="M7.5 17.5h21l-2.6 11.2a3.5 3.5 0 0 1-3.4 2.8h-9a3.5 3.5 0 0 1-3.4-2.8L7.5 17.5Z" fill="#FAF6EE" stroke="#3F2312" stroke-width="1.8" stroke-linejoin="round"/>
+              <rect x="6" y="15.5" width="24" height="3.2" rx="1.6" fill="#FAF6EE" stroke="#3F2312" stroke-width="1.6"/>
+            </svg>
+          </span>
+          <span class="brand-name">Proscoop</span>
+        </div>
+        <p class="footer-tagline">Protein yang enak. Harga anak kampus.</p>
+        <p class="footer-note">Es krim tinggi protein berbahan lokal tempe dan susu kedelai (bebas laktosa) dalam porsi praktis 100 ml.</p>
+        <p class="footer-copy">© 2026 Proscoop. Jakarta, Indonesia.</p>
+      </div>
+
+      <div>
+        <h4>Menu</h4>
+        <ul class="team-list footer-links">
+          <li><a href="#menu">Varian &amp; Harga</a></li>
+          <li><a href="#bandingkan">Bandingkan</a></li>
+          <li><a href="#cara-pesan">Cara Pesan</a></li>
+          <li><a href="#hub-qr">Uji Rasa &amp; Loyalitas</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Hubungi &amp; Pre-Order</h4>
+        <ul class="team-list footer-links">
+          <li>WhatsApp: <a href="https://wa.me/6281298341644" target="_blank" rel="noopener">+62 812-9834-1644</a></li>
+          <li>Instagram: <span>@proscoop.id</span></li>
+          <li>Area layanan: Jakarta &amp; sekitarnya</li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobile Bottom Navigation -->
+  <nav class="mobile-bar" aria-label="Navigasi cepat seluler">
+    <a href="#menu">
+      <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="9" r="5"/><path d="M8 13h8l-1.5 7h-5L8 13Z"/></svg>
+      <span>Varian</span>
+    </a>
+    <a href="#bandingkan">
+      <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      <span>Banding</span>
+    </a>
+    <a href="#hub-qr" data-switch-tab="feedback">
+      <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg>
+      <span>Uji Rasa</span>
+    </a>
+    <button type="button" id="mobileCartBtn">
+      <span class="mobile-cart-icon">
+        <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/></svg>
+        <span class="cart-badge-mini" id="mobileCartCount" hidden>0</span>
+      </span>
+      <span>Pesan</span>
+    </button>
+  </nav>
+
+  <!-- Product Detail Modal -->
+  <div class="modal-backdrop" id="detailModal" role="dialog" aria-modal="true" aria-labelledby="detailTitle" hidden>
+    <div class="modal-card">
+      <button type="button" class="modal-close" data-close-modal="detailModal" aria-label="Tutup detail produk">✕</button>
+      <div class="detail-grid" id="detailContent"></div>
+    </div>
+  </div>
+
+  <!-- Monochrome Cup Sticker Label Modal (UTS 7.1) -->
+  <div class="modal-backdrop" id="labelModal" role="dialog" aria-modal="true" aria-labelledby="labelTitle" hidden>
+    <div class="modal-card modal-card-narrow">
+      <button type="button" class="modal-close" data-close-modal="labelModal" aria-label="Tutup preview stiker">✕</button>
+      <h3 id="labelTitle">Desain Stiker Kemasan 100 ml (Monokrom)</h3>
+      <p class="form-hint">Sesuai spesifikasi MVP pada laporan (stiker monokrom hemat cetak untuk paper cup 100 ml).</p>
+
+      <div class="label-switch">
+        <button type="button" class="filter-chip is-active" data-label-variant="choco">Tempe Choco-Banana</button>
+        <button type="button" class="filter-chip" data-label-variant="matcha">Susu Kedelai Matcha</button>
+      </div>
+
+      <div class="sticker-preview" id="stickerPreview">
+        <div class="sticker-left">
+          <div class="sticker-brand">PROSCOOP</div>
+          <div class="sticker-sub">ES KRIM TINGGI PROTEIN • 100 ML</div>
+          <div class="sticker-variant" id="stickerVariantName">TEMPE CHOCO-BANANA</div>
+          <div class="sticker-protein" id="stickerProteinText">Est. Protein: ~10–12 g / cup*</div>
+          <p class="sticker-ing" id="stickerIng"><strong>Komposisi:</strong> Tempe kukus lokal, pisang matang, bubuk kakao murni, susu kedelai, pemanis alami.</p>
+          <p class="sticker-exp">Simpan beku -18°C • Baik sebelum: ___ / ___ / 2026<br/>*Nilai gizi resmi menunggu hasil uji lab pangan.</p>
+        </div>
+        <div class="sticker-right">
+          <svg viewBox="0 0 64 64" width="74" height="74" aria-label="Placeholder QR Code Feedback dan Order">
+            <rect width="64" height="64" fill="#fff" stroke="#000" stroke-width="2"/>
+            <rect x="6" y="6" width="16" height="16" fill="#000"/><rect x="9" y="9" width="10" height="10" fill="#fff"/><rect x="12" y="12" width="4" height="4" fill="#000"/>
+            <rect x="42" y="6" width="16" height="16" fill="#000"/><rect x="45" y="9" width="10" height="10" fill="#fff"/><rect x="48" y="12" width="4" height="4" fill="#000"/>
+            <rect x="6" y="42" width="16" height="16" fill="#000"/><rect x="9" y="45" width="10" height="10" fill="#fff"/><rect x="12" y="48" width="4" height="4" fill="#000"/>
+            <path d="M27 8h4v4h-4zm8 0h3v8h-3zm-8 10h8v4h-8zm-19 9h6v4H8zm10 0h8v4h-8zm12 0h4v8h-4zm8 0h6v4h-6zm10 0h8v6h-8zM8 35h10v4H8zm14 0h6v4h-6zm16 2h6v6h-6zm10 0h8v4h-8zM28 43h6v4h-6zm0 8h8v7h-8zm12-3h4v10h-4zm8 0h10v4H48zm4 6h6v4h-6z" fill="#000"/>
+          </svg>
+          <span>Scan QR:<br/>Nilai Rasa &amp; PO</span>
+        </div>
+      </div>
+
+      <div class="form-actions">
+        <button type="button" class="btn btn-dark" id="printLabelBtn">Cetak Stiker (Print)</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Slide-Over Cart & WhatsApp Pre-Order Drawer -->
+  <div class="drawer-backdrop" id="cartDrawer" role="dialog" aria-modal="true" aria-labelledby="cartTitle" hidden>
+    <div class="drawer-panel">
+      <div class="drawer-head">
+        <div>
+          <h2 id="cartTitle">Keranjang Pre-Order</h2>
+          <p class="drawer-sub">Batch perdana • Pesan langsung via WhatsApp</p>
+        </div>
+        <button type="button" class="modal-close" id="closeCartBtn" aria-label="Tutup keranjang">✕</button>
+      </div>
+
+      <div class="drawer-body">
+        <ul class="cart-items" id="cartItemsList"></ul>
+
+        <form class="checkout-form" id="checkoutForm" hidden>
+          <h3>Detail pengiriman / ambil</h3>
+          <label class="field">
+            <span>Nama pemesan</span>
+            <input type="text" id="custName" placeholder="Nama lengkap / panggilan" required />
+          </label>
+          <div class="field-row">
+            <label class="field">
+              <span>Metode terima</span>
+              <select id="deliveryMethod">
+                <option value="COD Kampus UPNVJ Pondok Labu">COD Kampus UPNVJ</option>
+                <option value="Ambil di Gym Mitra (Titip Jual)">Ambil di Gym Mitra</option>
+                <option value="Kurir Instan + Cooler Bag (Jakarta)">Kurir Instan (Jakarta)</option>
+              </select>
+            </label>
+            <label class="field">
+              <span>Jadwal batch</span>
+              <select id="batchSlot">
+                <option value="Batch Jumat (Sore)">Batch Jumat (Sore)</option>
+                <option value="Batch Minggu (Pagi)">Batch Minggu (Pagi)</option>
+              </select>
+            </label>
+          </div>
+          <label class="field">
+            <span>Catatan rasa bundling / lokasi COD</span>
+            <input type="text" id="custNotes" placeholder="Misal: 2 Choco-Banana + 1 Matcha, lobi FIK" />
+          </label>
+
+          <details class="wa-preview-box">
+            <summary>Lihat pratinjau pesan WhatsApp</summary>
+            <pre id="waPreviewText"></pre>
+          </details>
+        </form>
+      </div>
+
+      <div class="drawer-footer" id="cartFooter" hidden>
+        <div class="total-row">
+          <div>
+            <span>Total estimasi</span>
+            <small id="totalCupsMeta">0 cup • tanpa komisi platform</small>
+          </div>
+          <strong id="cartTotalPrice">Rp0</strong>
+        </div>
+        <div class="drawer-cta-group">
+          <button type="button" class="btn btn-gold btn-full" id="sendWaBtn">Kirim Pre-Order via WhatsApp</button>
+          <button type="button" class="btn btn-outline-dark btn-full" id="copyWaBtn">Salin Format Pesan</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
